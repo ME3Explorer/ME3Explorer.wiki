@@ -4,5 +4,6 @@ Contributing code to the ME3Explorer wiki requires you to follow the guidelines 
 * Code that is ready for reviewing, but is not yet put into a release, should be pull-requested (through the website, or through command line if you know how to do that) to bugfix. Code should never be directly pushed to master.
 * Bugfix should always be a good point to base a new branch off. A new developer should be able to make a clone of bugfix into their own branch and have it work, so that their own work is not impeded.
 * When a new release is made, a pull from bugfix to master is done with the new revision number.
+* Releases should always have a changelog. Otherwise user's (and developers) won't know what's actually changed. Changes should only be listed since the last release.
 
 New versions must have an exact format for the archive. They must be .zip files, with a top level folder named ME3Explorer. Inside of this should be the output of bin/debug or bin/release. If the attached binary is not in this format Version Switcher will not work.
