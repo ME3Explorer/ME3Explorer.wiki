@@ -1,3 +1,5 @@
-Welcome to the ME3Explorer wiki!
+Welcome to the ME3Explorer github repository !
 
 Please see the links on the sidebar.
+
+If you are searching the 'real' ME3Explorer wiki, follow this link : http://me3explorer.wikia.com
