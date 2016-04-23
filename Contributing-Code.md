@@ -1,6 +1,0 @@
-Contributing code to ME3Explorer requires you to follow the guidelines outlined in this document. By not following these guidelines development is impeded because branches will come out of sync and work that has been done on certain features may be unaccounted for. Repeated offenses will restrict your ability to contribute.
-
-* You should use your own fork or branch and commit your changes to this.
-* Code that is ready for reviewing, should be pull-requested (through the website, or through command line if you know how to do that) to master.
-* Releases should always have a changelog. Otherwise user's (and developers) won't know what's actually changed. Changes should only be listed since the last release.
-* Releases (binary) must follow a strict file heirarchy. They should have a single top level folder named ME3Explorer. In this folder should be the contents of bin/debug or bin/release. This folder should be zipped (into a .zip file) and named ME3Explorer_[releasetype]_r[revision].zip. Releasetype being named stable, rc, or dev. Other archive types are not allowed.
