@@ -8,3 +8,5 @@ If you have a great idea for how to make ME3Explorer better, or if you've encoun
 * Write some code that does something cool.
 * Make a pull request to Beta.
 * We'll take a look at your code, maybe ask you to make some changes, and once it looks good we'll merge it in.
+
+(Note for those compiling the solution for the first time: You may have to compile twice for it to work.)
